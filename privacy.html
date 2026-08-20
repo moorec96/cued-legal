@@ -10,7 +10,7 @@
 <div class="wrap">
   <header>
     <h1>Cued — Privacy Policy</h1>
-    <p class="meta"><strong>Effective date:</strong> June 30, 2026</p>
+    <p class="meta"><strong>Effective date:</strong> August 20, 2026</p>
     <p class="meta"><strong>App:</strong> Cued — personal multi-media tracker</p>
     <p class="meta"><strong>Provider:</strong> Caleb Moore ("we", "us", "our")</p>
     <p class="meta"><strong>Contact:</strong> <a href="mailto:cued.media@outlook.com">cued.media@outlook.com</a></p>
@@ -39,21 +39,32 @@
   <p>You can delete any of this at any time within the app, or by uninstalling the app.</p>
 
   <h2>3. Data we get from third-party catalog sources</h2>
-  <p>To show details about titles, Cued retrieves information from third-party catalog
-  providers. Only your <strong>search terms and lookup requests</strong> are sent to these
-  providers so they can return results; the results are then cached on your device. The
-  providers are:</p>
+  <p>To show details about titles, Cued looks up information from catalog sources.
+  Only your <strong>search terms and lookup requests</strong> are used to return
+  results, which are then cached on your device. Some lookups go
+  <strong>directly</strong> from your device to a provider (which therefore
+  receives your request and your device's IP address); others are routed
+  <strong>through our backend</strong>, so the provider does not receive your
+  device's IP.</p>
+  <p><strong>Contacted directly from your device:</strong></p>
   <ul>
-    <li><strong>TMDB</strong> (movies and TV) — subject to the TMDB / TiVo terms.</li>
     <li><strong>Open Library</strong> and <strong>Google Books</strong> (books).</li>
-    <li><strong>RAWG</strong> (video games).</li>
-    <li><strong>BoardGameGeek</strong> (board games).</li>
     <li><strong>MusicBrainz</strong> and <strong>Cover Art Archive</strong> (music).</li>
-    <li><strong>AniList</strong> and <strong>MyAnimeList</strong> (anime and manga).</li>
+    <li><strong>AniList</strong> (anime and manga; <strong>MyAnimeList</strong>
+      only if you choose to connect a MyAnimeList account).</li>
   </ul>
-  <p>Each provider has its own privacy policy governing the requests it receives. We do not
-  control those providers. Cover images and metadata remain the property of their
-  respective rights holders and are shown for identification purposes.</p>
+  <p><strong>Retrieved through our backend on your behalf</strong> (your search
+  terms reach our server, which performs the lookup and returns results):</p>
+  <ul>
+    <li>Movies and TV — served from our catalog, which is built from public
+      sources including <strong>TheTVDB</strong> and <strong>TMDB</strong>
+      (subject to the TMDB / TiVo terms).</li>
+    <li>Video games — served from our catalog, built from <strong>IGDB</strong>.</li>
+    <li>Board games — <strong>BoardGameGeek</strong>.</li>
+  </ul>
+  <p>Each provider has its own privacy policy governing the requests it receives.
+  We do not control those providers. Cover images and metadata remain the property
+  of their respective rights holders and are shown for identification purposes.</p>
 
   <h2>4. Optional features that send data off your device</h2>
   <p>These features are <strong>off until you enable them</strong>. Each is described by
@@ -77,23 +88,44 @@
       property.</li>
   </ul>
 
-  <h3>4.2 Sharing <em>(optional)</em></h3>
-  <p>If you choose to share a list or your profile, Cued transmits only <strong>opaque
-  catalog identifiers</strong> (references that point to items in third-party catalogs) and
-  <strong>your own content</strong> (your notes, list names, etc.). We do <strong>not</strong>
-  store third-party catalog content (titles, descriptions, or cover images) on our servers
-  as part of sharing. Shared content is visible to the people you share it with.</p>
+  <h3>4.2 Sharing and social features <em>(optional)</em></h3>
+  <p>Cued includes optional social features — a shareable profile, shared and
+  collaborative lists, and following other people. <strong>Nothing is shared
+  until you choose to publish or share it.</strong> When you do, that content is
+  stored on our Azure backend, associated with an account identifier, and is
+  <strong>visible to the people you share it with</strong>. Unlike your cloud
+  backup (Section 4.1), shared content is <strong>not</strong> end-to-end
+  encrypted: our servers can read it, because we screen submitted text for
+  objectionable content to keep the community safe.</p>
+  <p><strong>What is sent when you publish a profile or share a list:</strong></p>
+  <ul>
+    <li>Your <strong>display name</strong> and, if you set one, your
+      <strong>profile photo (avatar)</strong>.</li>
+    <li><strong>Opaque catalog identifiers</strong> for the items you include
+      (references that point to catalog entries — we do <strong>not</strong> store
+      third-party titles, descriptions, or cover images as part of sharing).</li>
+    <li>Your own content about those items: <strong>ratings, review text,
+      statuses, favorites, and list names and descriptions</strong>, plus any
+      optional profile details you add (such as a birth year).</li>
+    <li>For shared or collaborative lists: the <strong>display names</strong> of
+      members and who added each entry.</li>
+  </ul>
+  <p><strong>Deletion:</strong> you can stop sharing at any time, which withdraws
+  your published profile or list from our servers. Deleting your account
+  (Settings &#9656; Delete account) removes your shared profile, your list
+  memberships, and the rest of your server-side data.</p>
 
   <h2>5. Accounts and authentication</h2>
   <p>The core app does not require an account. Optional features (Section 4) may require you
   to sign in. If you use cloud backup, an account is created for you automatically to
   associate your encrypted backup with your device, and you may optionally sign in with
   Apple to restore your backup on another device. We receive only the account identifier
-  needed to associate your backup with you.</p>
-  <p>To protect optional server features from abuse, the app may use <strong>platform
-  integrity attestation</strong> (Apple App Attest / Google Play Integrity). This verifies
-  the request comes from a genuine, unmodified app and device; it does not identify you
-  personally.</p>
+  needed to associate your data with you; if Apple provides an email address as part of
+  sign-in, we do <strong>not</strong> store it.</p>
+  <p>Some optional server features may be protected by <strong>platform integrity
+  attestation</strong> (Apple App Attest / Google Play Integrity). Where enabled, this
+  verifies that a request comes from a genuine, unmodified app and device; it does not
+  identify you personally.</p>
 
   <h2>6. Analytics and crash reporting</h2>
   <p>Cued does not collect analytics or advertising data.</p>
