@@ -10,7 +10,7 @@
 <div class="wrap">
   <header>
     <h1>Cued — Privacy Policy</h1>
-    <p class="meta"><strong>Effective date:</strong> August 21, 2026</p>
+    <p class="meta"><strong>Effective date:</strong> November 30, 2026</p>
     <p class="meta"><strong>App:</strong> Cued — personal multi-media tracker</p>
     <p class="meta"><strong>Provider:</strong> Caleb Moore ("we", "us", "our")</p>
     <p class="meta"><strong>Contact:</strong> <a href="mailto:cued.media@outlook.com">cued.media@outlook.com</a></p>
@@ -21,14 +21,16 @@
   <p>Cued is a <strong>local-first</strong> app. Your library — the movies, TV, books,
   video games, music, board games, anime, and manga you track, along with your ratings,
   notes, statuses, dates, and lists — is stored <strong>on your device</strong> and, by
-  default, <strong>never leaves it</strong>. Some <strong>optional</strong> features
-  (cloud backup and sharing) send data off your device only when <strong>you</strong>
-  choose to turn them on. We do not sell your personal data.</p>
+  default, <strong>never leaves it</strong>, with one exception: your
+  <strong>ratings</strong> are sent, without your name, to calculate Cued community scores
+  (Section 4.3), which you can turn off at any time. Other <strong>optional</strong>
+  features (cloud backup and sharing) send data off your device only when
+  <strong>you</strong> choose to turn them on. We do not sell your personal data.</p>
 
   <h2>2. Data stored on your device</h2>
   <p>The following is created and stored locally in the app's on-device database and does
   <strong>not</strong> leave your device unless you enable an optional feature in
-  Section 4:</p>
+  Section 4 (except ratings for community scores, Section 4.3):</p>
   <ul>
     <li>Your tracked items and the catalog details cached for them (title, creators, year,
       cover image, description, and external catalog IDs).</li>
@@ -65,9 +67,10 @@
   We do not control those providers. Cover images and metadata remain the property
   of their respective rights holders and are shown for identification purposes.</p>
 
-  <h2>4. Optional features that send data off your device</h2>
-  <p>These features are <strong>off until you enable them</strong>. Each is described by
-  what it sends, where it goes, and how to delete it.</p>
+  <h2>4. Features that send data off your device</h2>
+  <p>Cloud Backup and Sharing are <strong>off until you enable them</strong>. Community
+  scores (Section 4.3) are <strong>on by default</strong> and can be turned off. Each is
+  described by what it sends, where it goes, and how to delete it.</p>
 
   <h3>4.1 Cloud Backup <em>(optional)</em></h3>
   <p>If you enable cloud backup, Cued uploads a backup of your library to our backend
@@ -113,6 +116,25 @@
   your published profile or list from our servers. Deleting your account
   (Settings &#9656; Delete account) removes your shared profile, your list
   memberships, and the rest of your server-side data.</p>
+
+  <h3>4.3 Community scores <em>(on by default; you can turn it off)</em></h3>
+  <p>Cued shows a community score for items, calculated from ratings by Cued users. To
+  contribute to it, when you rate an item the app sends that rating to our backend
+  (hosted on Microsoft Azure). The first time this is on, ratings already in your
+  library are sent once as well.</p>
+  <ul>
+    <li><strong>What is sent:</strong> the item's catalog identifier, its medium (for
+      example, movie or book), and your score, linked to a random app-install identifier
+      (and, if you use cloud backup or sharing, your account identifier) so each person
+      counts once. No review text, notes, statuses, dates, or names are sent.</li>
+    <li><strong>How it's used:</strong> only to compute aggregate community scores. Other
+      people see the aggregate, never your individual rating (unless you share it through
+      Section 4.2).</li>
+    <li><strong>Turning it off:</strong> Settings &#9656; Privacy &#9656; "Contribute
+      ratings to community scores". When off, no ratings are sent, and the app removes the
+      ratings this device previously contributed for items still in your library.
+      Deleting your account removes all of your contributed ratings.</li>
+  </ul>
 
   <h2>5. Accounts and authentication</h2>
   <p>The core app does not require an account. Optional features (Section 4) may require you
