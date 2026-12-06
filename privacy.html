@@ -10,7 +10,7 @@
 <div class="wrap">
   <header>
     <h1>Cued — Privacy Policy</h1>
-    <p class="meta"><strong>Effective date:</strong> November 30, 2026</p>
+    <p class="meta"><strong>Effective date:</strong> December 5, 2026</p>
     <p class="meta"><strong>App:</strong> Cued — personal multi-media tracker</p>
     <p class="meta"><strong>Provider:</strong> Caleb Moore ("we", "us", "our")</p>
     <p class="meta"><strong>Contact:</strong> <a href="mailto:cued.media@outlook.com">cued.media@outlook.com</a></p>
@@ -75,19 +75,32 @@
   <h3>4.1 Cloud Backup <em>(optional)</em></h3>
   <p>If you enable cloud backup, Cued uploads a backup of your library to our backend
   (hosted on Microsoft Azure, region: East US). <strong>The backup is encrypted on your
-  device before it is uploaded</strong> using a key that is stored only on your device's
-  secure storage (Keychain / Keystore) and is <strong>never sent to or held by our
-  servers</strong>. This means we <strong>cannot read</strong> the contents of your backup
-  — we only store an unreadable encrypted blob so you can restore it on your device.</p>
+  device before it is uploaded</strong> with a random data key that is created on your
+  device and kept in its secure storage (Keychain / Keystore). This means we
+  <strong>cannot read</strong> the contents of your backup — we only store an unreadable
+  encrypted blob.</p>
+  <p><strong>Recovery on a new device.</strong> When you set up cloud backup you choose a
+  <strong>recovery passphrase</strong>. Your device uses the passphrase to encrypt
+  (&ldquo;wrap&rdquo;) a copy of the data key, and uploads only that wrapped copy so you can
+  restore your backup on another device. The passphrase itself is <strong>never sent to
+  us</strong>; it is stored only in your device's secure storage so you aren't asked for
+  it again. Without your passphrase (or a device that still holds the key), neither we nor
+  anyone else can unlock the wrapped key or read your backup. Choose a passphrase you
+  don't use elsewhere: as with any passphrase-protected data, a weak passphrase is easier
+  to guess. You can change the passphrase in the app at any time.</p>
   <ul>
-    <li><strong>What is stored:</strong> one or more encrypted backup blobs of your library.</li>
+    <li><strong>What is stored:</strong> your encrypted backup, its passphrase-wrapped
+      key, and basic details about it (time, size, app and data-format version, and a
+      device label such as &ldquo;iPhone&rdquo;).</li>
     <li><strong>Where:</strong> our Azure backend (East US).</li>
-    <li><strong>Retention:</strong> kept until you delete the backup or your account, or
-      disable backup.</li>
-    <li><strong>Deletion:</strong> you can delete your backup from within the app at any
-      time; this performs a permanent server-side deletion. If you lose your encryption
-      key, the backup cannot be recovered (by you or by us) — this is a deliberate privacy
-      property.</li>
+    <li><strong>Retention:</strong> kept until you turn off cloud backup, delete the backup,
+      or delete your account. If you stop being able to make new cloud backups (for example,
+      if a subscription ends), your last backup is kept so you can still restore it until
+      you delete it.</li>
+    <li><strong>Deletion:</strong> turning off or deleting cloud backup in the app
+      permanently deletes the backup and its wrapped key from our servers. If you forget
+      your passphrase and no longer have a device holding the key, the backup cannot be
+      recovered (by you or by us) — this is a deliberate privacy property.</li>
   </ul>
 
   <h3>4.2 Sharing and social features <em>(optional)</em></h3>
@@ -140,7 +153,7 @@
   <p>The core app does not require an account. Optional features (Section 4) may require you
   to sign in. If you use cloud backup, an account is created for you automatically to
   associate your encrypted backup with your device, and you may optionally sign in with
-  Apple to restore your backup on another device. We receive only the account identifier
+  Apple so you can restore your backup (with your recovery passphrase) on another device. We receive only the account identifier
   needed to associate your data with you; if Apple provides an email address as part of
   sign-in, we do <strong>not</strong> store it.</p>
   <p>Some optional server features may be protected by <strong>platform integrity
